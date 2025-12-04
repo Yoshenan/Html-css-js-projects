@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+/* Center the login box */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: url('https://plus.unsplash.com/premium_photo-1661883991651-b5487771e9aa?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8d2F0ZXJmYWxsfGVufDB8fDB8fHww&fm=jpg&q=60&w=3000') no-repeat;
+  background-size: cover;
+}
+
+/* Main login box */
+.userinput {
+  width: 400px;
+  background: hsl(87, 17%, 61%);
+  color: white;
+  border-radius: 20px;
+  padding: 30px 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Title */
+.userinput h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Form elements */
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+/* Button */
+button {
+  width: 100%;
+  border: none;
+  background-color: hsl(87, 86%, 47%);
+  color: white;
+  padding: 14px 20px;
+  margin: 10px 0;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: hsl(87, 86%, 40%);
+}
+
+/* Remember/Forgot row */
+.remember {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.remember a {
+  color: white;
+  text-decoration: none;
+}
+
+.remember a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,83 @@
+.slidecontainer {
+  width: 100%; /* Width of the outside container */
+}
+
+/* The slider itself */
+.slider {
+  -webkit-appearance: none;  /* Override default CSS styles */
+  appearance: none;
+  width: 100%; /* Full-width */
+  height: 25px; /* Specified height */
+  background: #d3d3d3; /* Grey background */
+  outline: none; /* Remove outline */
+  opacity: 0.7; /* Set transparency (for mouse-over effects on hover) */
+  -webkit-transition: .2s; /* 0.2 seconds transition on hover */
+  transition: opacity .2s;
+}
+
+/* Mouse-over effects */
+.slider:hover {
+  opacity: 1; /* Fully shown on mouse-over */
+}
+
+input[type="number"]{
+  width: 85%;
+  padding: 11px;
+  margin-top: 6px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background-color: aqua;
+}
+
+
+body {
+  display: flex;
+  padding: 0;
+  margin: 0;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Courier New', Courier, monospace;
+
+}
+
+
+.container{
+  background: darkcyan;
+  color: aliceblue;
+  padding: 20px;
+  border-radius: 10px;
+
+
+
+
+}
+
+.input{
+    width: 100%;
+    font-size: 20px;
+    height: 30px;
+
+}
+
+.payment{
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.qrcode{
+  width: 100%;
+  height: fit-content;
+  size: 200*200;
+  font-style: oblique;
+  background-color: cyan;
+
+
+
+}
+
+
+
+

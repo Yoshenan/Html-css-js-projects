@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style3.css">
+  <title>Loan Calculator</title>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Loan Calculator</h1>
+
+    <p>Loan Amount ($)
+      <input onchange="calculateLoan()" type="number" id="loan-amount" min="1" max="400000" value="10000">
+    </p>
+    <div class="slidecontainer">
+      <input type="range" min="1" max="400000" value="10000" class="slider" id="loan-amount-slider">
+    </div>
+
+    <p>Interest Rate (%)
+      <input onchange="calculateLoan()" type="number" id="interest-rate" min="1" max="100" value="5">
+    </p>
+    <div class="slidecontainer">
+      <input type="range" min="1" max="100" value="5" class="slider" id="interest-rate-slider">
+    </div>
+
+    <p>Tenure Years
+      <input onchange="calculateLoan()" type="number" id="tenure-year" min="1" max="9" value="3">
+    </p>
+    <div class="slidecontainer">
+      <input type="range" min="1" max="9" value="3" class="slider" id="tenure-year-slider">
+    </div>
+
+    <p id="payment">Monthly Payment: RM 0.00</p>
+    <button onclick="calculateLoan()">Calculate</button>
+  
+    <div class = "qrcode">
+      <img id = "qrcode"  src="Attendance.png">
+   </div>
+
+
+  <script src="index.js"></script>
+
+</body>
+</html>
